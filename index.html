@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Tìm phòng trọ, phòng cho thuê quanh đây">
     <title>Tìm Trọ Quanh Đây</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style3.css">
 </head>
 <body>
     <!-- Header -->
@@ -15,7 +15,14 @@
                 <img src="images/logo2.png" alt="Tìm Trọ Logo" class="logo-img">
                 <span class="logo-text">Tìm Trọ</span>
             </div>
-            <nav class="nav">
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Mở menu" aria-expanded="false" aria-controls="main-nav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav" id="main-nav">
                 <ul>
                     <li><a href="#home">Trang Chủ</a></li>
                     <li><a href="#search">Tìm Kiếm</a></li>
@@ -69,7 +76,7 @@
     </main>
 
     <!-- Footer -->
-    <footer class="footer">
+    <footer id="contact" class="footer">
         <div class="container">
             <p>&copy; 2026 Tìm Trọ. All rights reserved.</p>
         </div>
@@ -111,7 +118,7 @@
                         <div class="detail-type" id="detail-type"></div>
                         <h1 id="detail-name" class="detail-name"></h1>
                         <div class="detail-price" id="detail-price"></div>
-                        
+
                         <div class="detail-section">
                             <h3>📍 Địa chỉ</h3>
                             <p id="detail-address"></p>
@@ -161,6 +168,7 @@
         </div>
     </div>
 
+    <script src="js/nav.js"></script>
     <script src="js/script.js"></script>
 </body>
 </html>
