@@ -62,27 +62,48 @@ function setupSearchForm() {
     }
 }
 
+// Hàm helper: Chuyển đổi chuỗi tiếng Việt có dấu thành không dấu
+function removeVietnameseTones(str) {
+    if (!str) return '';
+    return str
+        .normalize('NFD') // Tách các ký tự có dấu thành ký tự gốc và dấu (vd: 'ệ' -> 'e' + '̣' + '^')
+        .replace(/[\u0300-\u036f]/g, '') // Loại bỏ các ký tự dấu kết hợp
+        .replace(/đ/g, 'd') // Xử lý riêng chữ đ thường
+        .replace(/Đ/g, 'D'); // Xử lý riêng chữ Đ hoa
+}
+
 function handleSearch() {
     const addressInput = document.querySelector('input[placeholder="Nhập địa chỉ..."]');
     const priceInput = document.querySelector('input[placeholder="Giá tối đa (VNĐ)"]');
     
-    const address = addressInput.value.trim().toLowerCase();
+    // Lấy giá trị gốc từ input
+    const rawAddress = addressInput.value.trim();
+    
+    // Chuyển đổi từ khóa tìm kiếm sang không dấu và in thường
+    const searchAddress = removeVietnameseTones(rawAddress).toLowerCase();
+    
     const maxPrice = priceInput.value ? parseInt(priceInput.value) : null;
 
     // Nếu cả hai ô để trống thì hiển thị toàn bộ danh sách
-    if (!address && !maxPrice) {
+    if (!rawAddress && !maxPrice) {
         displaySearchResults(allRooms, '', null);
         return;
     }
 
-    // Filter rooms based on search criteria
+    // Lọc danh sách phòng
     const filteredRooms = allRooms.filter(room => {
-        const addressMatch = !address || room.address.toLowerCase().includes(address);
+        // Chuyển đổi địa chỉ của từng phòng trong mảng sang không dấu và in thường
+        const roomAddressNormalized = removeVietnameseTones(room.address).toLowerCase();
+        
+        // So sánh chuỗi đã loại bỏ dấu
+        const addressMatch = !searchAddress || roomAddressNormalized.includes(searchAddress);
         const priceMatch = !maxPrice || room.price <= maxPrice;
+        
         return addressMatch && priceMatch;
     });
 
-    displaySearchResults(filteredRooms, address, maxPrice);
+    // Vẫn truyền rawAddress (giữ nguyên dấu nếu người dùng có nhập) để hiển thị UI nếu cần
+    displaySearchResults(filteredRooms, rawAddress, maxPrice);
 }
 
 // ====== Display Search Results ======
