@@ -1,0 +1,108 @@
+{
+  "rooms": [
+    {
+      "id": 1,
+      "name": "Phòng trọ cao cấp gần ĐH Bách Khoa",
+      "address": "123 Đường Láng, Hà Nội",
+      "price": 3500000,
+      "area": 25,
+      "type": "Phòng đơn",
+      "utilities": ["WiFi", "Máy lạnh", "Tủ lạnh"],
+      "image": "./images/room1.svg",
+      "images": ["./images/room1.svg", "./images/room2.svg", "./images/room3.svg"],
+      "phone": "0912345678",
+      "description": "Phòng rộng, sáng, có ban công, giáp đường"
+    },
+    {
+      "id": 2,
+      "name": "Phòng trọ gần Trường Kinh tế",
+      "address": "456 Nguyễn Trãi, Hà Nội",
+      "price": 2800000,
+      "area": 20,
+      "type": "Phòng đôi",
+      "utilities": ["WiFi", "Máy lạnh"],
+      "image": "./images/room2.svg",
+      "images": ["./images/room2.svg", "./images/room3.svg", "./images/room4.svg"],
+      "phone": "0987654321",
+      "description": "Phòng mới, thoáng mát, an toàn 24/7"
+    },
+    {
+      "id": 3,
+      "name": "Chung cư mini gần Trung tâm",
+      "address": "789 Hàng Buồm, Hà Nội",
+      "price": 4200000,
+      "area": 30,
+      "type": "Phòng studio",
+      "utilities": ["WiFi", "Máy lạnh", "Tủ lạnh", "Bếp"],
+      "image": "./images/room3.svg",
+      "images": ["./images/room3.svg", "./images/room4.svg", "./images/room5.svg"],
+      "phone": "0923456789",
+      "description": "Studio hiện đại, đầy đủ tiện nghi, gần công viên"
+    },
+    {
+      "id": 4,
+      "name": "Phòng trọ rẻ gần Siêu thị Aeon",
+      "address": "321 Phố Cổ, Hà Nội",
+      "price": 2000000,
+      "area": 18,
+      "type": "Phòng đơn",
+      "utilities": ["WiFi"],
+      "image": "./images/room4.svg",
+      "images": ["./images/room4.svg", "./images/room5.svg", "./images/room6.svg"],
+      "phone": "0934567890",
+      "description": "Phòng nhỏ nhưng sạch sẽ, giá rẻ"
+    },
+    {
+      "id": 5,
+      "name": "Phòng trọ luxe view Hồ Tây",
+      "address": "555 Thanh Niên, Hà Nội",
+      "price": 5500000,
+      "area": 35,
+      "type": "Phòng studio",
+      "utilities": ["WiFi", "Máy lạnh", "Tủ lạnh", "Bếp", "Máy giặt"],
+      "image": "./images/room5.svg",
+      "images": ["./images/room5.svg", "./images/room6.svg", "./images/room7.svg"],
+      "phone": "0945678901",
+      "description": "View đẹp, tiện nghi cao cấp, gần hồ"
+    },
+    {
+      "id": 6,
+      "name": "Phòng trọ gần trường Ngoại thương",
+      "address": "999 Thụy Khuê, Hà Nội",
+      "price": 3000000,
+      "area": 22,
+      "type": "Phòng đôi",
+      "utilities": ["WiFi", "Máy lạnh", "Tủ lạnh"],
+      "image": "./images/room6.svg",
+      "images": ["./images/room6.svg", "./images/room7.svg", "./images/room8.svg"],
+      "phone": "0956789012",
+      "description": "Gần trường, an toàn, có thang máy"
+    },
+    {
+      "id": 7,
+      "name": "Phòng trọ giá rẻ Hà Nội",
+      "address": "111 Trần Duy Hưng, Hà Nội",
+      "price": 2300000,
+      "area": 19,
+      "type": "Phòng đơn",
+      "utilities": ["WiFi"],
+      "image": "./images/room7.svg",
+      "images": ["./images/room7.svg", "./images/room8.svg", "./images/room1.svg"],
+      "phone": "0967890123",
+      "description": "Gần bến xe, giá cả phải chăng"
+    },
+    {
+      "id": 8,
+      "name": "Chung cư mini Cầu Giấy",
+      "address": "888 Duy Tân, Hà Nội",
+      "price": 3800000,
+      "area": 28,
+      "type": "Phòng studio",
+      "utilities": ["WiFi", "Máy lạnh", "Tủ lạnh", "Bếp"],
+      "image": "./images/room8.svg",
+      "images": ["./images/room8.svg", "./images/room1.svg", "./images/room2.svg"],
+      "phone": "0978901234",
+      "description": "Mới, sang trọng, gần siêu thị"
+    }
+  ]
+}

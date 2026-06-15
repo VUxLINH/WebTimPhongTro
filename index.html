@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tìm phòng trọ, phòng cho thuê quanh đây">
+    <title>Tìm Trọ Quanh Đây</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo2.png" alt="Tìm Trọ Logo" class="logo-img">
+                <span class="logo-text">Tìm Trọ</span>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home">Trang Chủ</a></li>
+                    <li><a href="#search">Tìm Kiếm</a></li>
+                    <li><a href="#about">Giới Thiệu</a></li>
+                    <li><a href="#contact">Liên Hệ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <h1>Tìm Phòng Trọ Dễ Dàng</h1>
+                <p>Tìm kiếm phòng trọ, phòng cho thuê giá tốt quanh đây</p>
+            </div>
+        </section>
+
+        <!-- Search Section -->
+        <section id="search" class="search-section">
+            <div class="container">
+                <h2>Tìm Kiếm Phòng</h2>
+                <form class="search-form">
+                    <input type="text" placeholder="Nhập địa chỉ..." class="input-field">
+                    <input type="number" placeholder="Giá tối đa (VNĐ)" class="input-field">
+                    <button type="submit" class="btn-search">Tìm Kiếm</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section class="results-section">
+            <div class="container">
+                <h2>Kết Quả Tìm Kiếm</h2>
+                <div id="results-container" class="results-container">
+                    <div class="no-results">Nhập thông tin để tìm kiếm phòng trọ</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>Giới Thiệu</h2>
+                <p>Đây là nền tảng giúp bạn tìm kiếm phòng trọ một cách nhanh chóng và tiện lợi.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Tìm Trọ. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Image Lightbox Modal -->
+    <div id="lightbox-modal" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <div class="lightbox-container">
+            <img id="lightbox-image" src="" alt="Phóng to" class="lightbox-image">
+            <button class="lightbox-arrow prev" id="lightbox-prev">❮</button>
+            <button class="lightbox-arrow next" id="lightbox-next">❯</button>
+            <div class="lightbox-counter">
+                <span id="lightbox-current">1</span> / <span id="lightbox-total">3</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Room Details Modal -->
+    <div id="room-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-body">
+                <div class="room-detail-container">
+                    <!-- Image Gallery -->
+                    <div class="gallery-section">
+                        <div class="gallery-main">
+                            <img id="detail-image" src="./images/room1.jpg" alt="Phòng trọ" class="detail-image">
+                            <button class="gallery-arrow prev" id="gallery-prev">❮</button>
+                            <button class="gallery-arrow next" id="gallery-next">❯</button>
+                            <div class="gallery-counter">
+                                <span id="current-image">1</span> / <span id="total-images">3</span>
+                            </div>
+                        </div>
+                        <div class="gallery-thumbnails" id="gallery-thumbnails"></div>
+                    </div>
+
+                    <div class="detail-info">
+                        <div class="detail-type" id="detail-type"></div>
+                        <h1 id="detail-name" class="detail-name"></h1>
+                        <div class="detail-price" id="detail-price"></div>
+                        
+                        <div class="detail-section">
+                            <h3>📍 Địa chỉ</h3>
+                            <p id="detail-address"></p>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3>📊 Thông Tin</h3>
+                            <div class="info-grid">
+                                <div class="info-item">
+                                    <span class="info-label">Diện tích:</span>
+                                    <span id="detail-area" class="info-value"></span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Loại phòng:</span>
+                                    <span id="detail-type-info" class="info-value"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3>✨ Tiện Nghi</h3>
+                            <div id="detail-utilities" class="utilities-list"></div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3>📝 Mô Tả</h3>
+                            <p id="detail-description"></p>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3>📞 Liên Hệ</h3>
+                            <div class="contact-info">
+                                <input type="text" id="detail-phone" readonly class="phone-display">
+                                <button id="btn-call" class="btn-call">
+                                    <span class="phone-icon">☎️</span> Gọi Ngay
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="detail-actions">
+                            <button id="btn-message" class="btn-message">💬 Gửi Tin Nhắn</button>
+                            <button id="btn-save" class="btn-save">❤️ Lưu Phòng</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
